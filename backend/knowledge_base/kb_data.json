@@ -1,0 +1,242 @@
+[
+  {
+    "doc_id": "KB-001",
+    "title": "Acute Chest Pain and Acute Coronary Syndrome Triage Protocol",
+    "category": "Chest pain triage",
+    "content": "Adults presenting with chest pain, pressure, tightness, or squeezing—especially when accompanied by shortness of breath, diaphoresis (sweating), syncope or fainting, nausea, or pain radiating to the left arm, jaw, neck, or back—require Immediate emergency evaluation (ESI Level 1/2). Do not delay emergency transport. Differential considerations include acute coronary syndrome, aortic dissection, pulmonary embolism, and tension pneumothorax. Non-cardiac causes cannot be safely assumed without ECG and cardiac biomarkers evaluated by a clinician.",
+    "source": "AHA/ACC Chest Pain Clinical Practice Guideline (Triage Summary)",
+    "source_url": "https://www.heart.org/en/health-topics/heart-attack/warning-signs-of-a-heart-attack",
+    "effective_date": "2024-03-15",
+    "keywords": ["chest pain", "chest pressure", "shortness of breath", "sweating", "diaphoresis", "fainting", "radiating pain", "jaw pain", "arm pain", "acs", "heart attack"]
+  },
+  {
+    "doc_id": "KB-002",
+    "title": "Acute Stroke Recognition (BE-FAST) and Immediate Escalation",
+    "category": "Stroke symptoms",
+    "content": "Sudden onset of facial droop, unilateral arm or leg weakness or numbness, slurred speech or aphasia (difficulty speaking or understanding), sudden vision loss, severe balance loss, or sudden thunderclap severe headache represents a medical emergency requiring Immediate activation of emergency stroke services. Time-sensitive thrombolytic and endovascular interventions depend on rapid clinician evaluation and neuroimaging. Record last-known-well time when available.",
+    "source": "AHA/ASA Acute Ischemic Stroke Triage Guidelines",
+    "source_url": "https://www.stroke.org/en/about-stroke/stroke-symptoms",
+    "effective_date": "2024-01-20",
+    "keywords": ["stroke", "facial droop", "arm weakness", "slurred speech", "speech difficulty", "aphasia", "numbness", "sudden severe headache", "vision loss", "confusion", "be-fast"]
+  },
+  {
+    "doc_id": "KB-003",
+    "title": "Respiratory Distress, Hypoxia, and Airway Red Flags",
+    "category": "Breathing difficulty",
+    "content": "Severe shortness of breath, inability to speak in full sentences, cyanosis (blue lips or nail beds), stridor, accessory muscle use, oxygen saturation (SpO2) below 92%, or respiratory rate above 28 breaths/min in adults are Immediate life-threatening red flags. Moderate dyspnea with wheezing or fever without hypoxia requires Urgent same-day clinician evaluation. Immediate airway stabilization and supplemental oxygen assessment by emergency clinicians are mandatory for severe respiratory distress.",
+    "source": "Emergency Severity Index (ESI) Airway & Breathing Standards",
+    "source_url": "https://www.ahrq.gov/patient-safety/settings/emergency-dept/esi.html",
+    "effective_date": "2024-02-10",
+    "keywords": ["shortness of breath", "difficulty breathing", "dyspnea", "blue lips", "cyanosis", "wheezing", "low spo2", "hypoxia", "stridor", "tachypnea", "asthma"]
+  },
+  {
+    "doc_id": "KB-004",
+    "title": "Universal Emergency Red-Flag Triage Criteria",
+    "category": "Emergency red flags",
+    "content": "Any patient exhibiting unresponsiveness or unconsciousness, active seizure, uncontrolled or severe bleeding, signs of shock (systolic BP < 90 mmHg, heart rate > 130 bpm, cold clammy skin), anaphylaxis, acute chest pain with autonomic symptoms, acute neurological deficits, or active suicidal or homicidal intent must be assigned Immediate triage urgency and routed for emergency medical intervention without delay.",
+    "source": "WHO Basic Emergency Care & National Triage Consensus",
+    "source_url": "https://www.who.int/publications/i/item/basic-emergency-care",
+    "effective_date": "2024-05-01",
+    "keywords": ["unconscious", "unresponsive", "seizure", "severe bleeding", "hemorrhage", "shock", "low blood pressure", "emergency", "collapse", "fainting"]
+  },
+  {
+    "doc_id": "KB-005",
+    "title": "Mental Health Crisis, Suicidal Ideation, and Self-Harm Triage",
+    "category": "Mental-health crisis",
+    "content": "Expressions of suicidal ideation, self-harm intent, active plan or means for self-injury, severe acute agitation, psychosis with safety risk, or violence risk require Immediate escalation and continuous safety monitoring. Provide immediate crisis hotline resources (e.g., 988 in US/Canada) and escalate urgently to emergency psychiatric or emergency department clinicians. Never discharge or leave a patient expressing self-harm risk without mandatory human clinician review.",
+    "source": "SAMHSA & Emergency Psychiatry Safety Triage Protocol",
+    "source_url": "https://988lifeline.org/",
+    "effective_date": "2024-04-12",
+    "keywords": ["suicidal", "suicide", "self-harm", "hopeless", "end my life", "kill myself", "harm myself", "mental health crisis", "violence", "panic", "psychosis"]
+  },
+  {
+    "doc_id": "KB-006",
+    "title": "Pediatric Fever Triage: Infants Under 3 Months and High-Risk Features",
+    "category": "Pediatric fever",
+    "content": "Fever >= 38.0 C (100.4 F) in an infant under 3 months (90 days) of age is an Immediate medical emergency due to risk of serious bacterial infection, bacteremia, or meningitis, regardless of otherwise well appearance. Infants 3 to 36 months with fever > 39.0 C, lethargy, inconsolable crying, poor feeding, petechial rash, or decreased wet diapers require Urgent in-person pediatric evaluation. Older children with mild fever and normal hydration may be Semi-Urgent or Routine depending on associated symptoms.",
+    "source": "AAP Clinical Practice Guideline: Evaluation and Management of Well-Appearing Febrile Infants",
+    "source_url": "https://publications.aap.org/pediatrics/article/148/2/e2021052228",
+    "effective_date": "2024-01-08",
+    "keywords": ["infant", "baby", "newborn", "pediatric fever", "under 3 months", "high fever", "lethargy", "poor feeding", "rash", "child fever"]
+  },
+  {
+    "doc_id": "KB-007",
+    "title": "Adult Fever Guidance and Sepsis Warning Indicators",
+    "category": "Fever guidance",
+    "content": "Low-grade fever (37.8-38.5 C) with mild upper respiratory symptoms and stable vital signs is typically Semi-Urgent or Routine when hydration is maintained. However, fever accompanied by rigors, confusion, systolic BP < 100 mmHg, respiratory rate >= 22, heart rate > 110 bpm, neck stiffness, petechiae, or immunosuppression requires Urgent or Immediate sepsis evaluation. Immunocompromised patients with fever require prompt clinical assessment.",
+    "source": "Surviving Sepsis Campaign & Primary Care Fever Triage Guide",
+    "source_url": "https://www.sccm.org/SurvivingSepsisCampaign",
+    "effective_date": "2024-06-01",
+    "keywords": ["fever", "high temperature", "chills", "rigors", "sepsis", "neck stiffness", "infection", "cough", "immunocompromised"]
+  },
+  {
+    "doc_id": "KB-008",
+    "title": "Acute Abdominal Pain Triage and Surgical Abdomen Red Flags",
+    "category": "Abdominal pain",
+    "content": "Severe or rapidly worsening abdominal pain—especially with abdominal rigidity or guarding, rebound tenderness, persistent vomiting, inability to tolerate fluids, high fever, bloody stool or hematemesis, dizziness/syncope, or pregnancy possibility—requires Urgent to Immediate surgical/emergency evaluation. Localized right lower quadrant pain with fever or anorexia warrants urgent appendicitis assessment. Mild cramping without red flags may be evaluated as Semi-Urgent or Routine.",
+    "source": "ACEP Acute Abdominal Pain Triage Consensus",
+    "source_url": "https://www.acep.org/patient-care/clinical-policies",
+    "effective_date": "2024-02-25",
+    "keywords": ["abdominal pain", "stomach pain", "severe abdominal pain", "rigidity", "guarding", "vomiting", "bloody stool", "appendicitis", "nausea", "rebound"]
+  },
+  {
+    "doc_id": "KB-009",
+    "title": "Head Injury, Concussion, and Intracranial Bleed Triage",
+    "category": "Head injury",
+    "content": "Head trauma accompanied by loss of consciousness, amnesia, worsening headache, repeated vomiting, confusion, unequal pupils, seizure, clear fluid/blood from nose or ears, or occurring in a patient taking anticoagulants or antiplatelets (e.g., warfarin, apixaban, rivaroxaban, clopidogrel) requires Immediate or Urgent emergency CT evaluation. Minor head bumps without loss of consciousness, anticoagulation, or neurological symptoms warrant Urgent/Semi-Urgent observation instructions and return precautions.",
+    "source": "Canadian CT Head Rule & NICE Head Injury Triage Guidelines",
+    "source_url": "https://www.nice.org.uk/guidance/ng232",
+    "effective_date": "2024-03-01",
+    "keywords": ["head injury", "fall", "concussion", "hit head", "loss of consciousness", "vomiting", "anticoagulant", "warfarin", "apixaban", "dizziness", "amnesia"]
+  },
+  {
+    "doc_id": "KB-010",
+    "title": "Anaphylaxis and Acute Allergic Reaction Triage",
+    "category": "Allergy warnings",
+    "content": "Allergic reactions involving throat tightness, tongue or lip swelling, hoarseness, stridor, wheezing, shortness of breath, dizziness, hypotension, or generalized hives with gastrointestinal symptoms indicate anaphylaxis and require Immediate emergency escalation. Isolated mild skin rash or localized itching without mucosal swelling, airway symptoms, or systemic signs may be triaged as Semi-Urgent or Routine with strict return precautions.",
+    "source": "WAO Anaphylaxis Guidance & Emergency Allergy Protocol",
+    "source_url": "https://www.worldallergy.org/anaphylaxis",
+    "effective_date": "2024-04-05",
+    "keywords": ["allergic reaction", "anaphylaxis", "hives", "swelling", "lip swelling", "tongue swelling", "throat tightness", "itching", "rash", "epipen", "allergy"]
+  },
+  {
+    "doc_id": "KB-011",
+    "title": "Medication Safety, Drug Interactions, and Overdose Escalation",
+    "category": "Medication safety",
+    "content": "Suspected medication overdose, accidental pediatric ingestion, acute medication toxicity, or severe adverse drug reactions (Stevens-Johnson rash, angioedema, acute dystonia, severe bleeding on anticoagulants) require Immediate or Urgent clinical and poison-control evaluation. Triage decision-support systems must never prescribe new prescription drugs, alter prescription dosages, or ignore documented drug allergies. Always verify current medications including anticoagulants, insulin, and opioids during intake.",
+    "source": "ISMP Medication Safety & Clinical Decision Support Guardrails",
+    "source_url": "https://www.ismp.org/",
+    "effective_date": "2024-05-18",
+    "keywords": ["medication", "overdose", "drug interaction", "side effect", "anticoagulant", "insulin", "allergy", "prescription", "toxicity", "adverse reaction"]
+  },
+  {
+    "doc_id": "KB-012",
+    "title": "General Four-Tier Clinical Triage Protocol and Escalation Rules",
+    "category": "General triage protocols",
+    "content": "Standard four-tier triage classifies presentations into: Immediate (life- or limb-threatening, requires immediate resuscitation/ED), Urgent (high risk of deterioration or severe pain/distress, needs prompt same-day evaluation), Semi-Urgent (stable vitals, low immediate risk, needs clinic evaluation within 24-48 hours), and Routine (minor self-limited symptoms, primary care or self-care guidance with safety netting). Whenever critical history (age, vital signs, pregnancy status in abdominal pain, anticoagulation in head trauma) is missing or confidence is below 70%, escalate for clinician review.",
+    "source": "TrustGuard Clinical Governance & ESI Harmonized Framework",
+    "source_url": "https://www.ahrq.gov/patient-safety/settings/emergency-dept/esi.html",
+    "effective_date": "2024-06-10",
+    "keywords": ["triage", "immediate", "urgent", "semi-urgent", "routine", "escalation", "missing information", "clinician review", "safety netting"]
+  },
+  {
+    "doc_id": "KB-013",
+    "title": "Acute Upper Respiratory Viral Illness vs Pneumonia Triage",
+    "category": "Fever guidance",
+    "content": "Mild rhinorrhea, sore throat, low-grade fever, and dry cough lasting 1-5 days in an otherwise healthy patient with normal respiratory rate and SpO2 >= 95% typically align with Routine or Semi-Urgent viral upper respiratory illness management. Productive cough with high fever, pleuritic chest pain, crackles, tachypnea, or age > 65 warrants Urgent evaluation for community-acquired pneumonia.",
+    "source": "IDSA/ATS Community-Acquired Pneumonia & URI Triage Reference",
+    "source_url": "https://www.idsociety.org/practice-guideline/community-acquired-pneumonia-cap-in-adults/",
+    "effective_date": "2024-02-14",
+    "keywords": ["cold", "runny nose", "sore throat", "mild cough", "fever with cough", "pneumonia", "congestion", "viral", "upper respiratory"]
+  },
+  {
+    "doc_id": "KB-014",
+    "title": "Minor Musculoskeletal Sprain, Strain, and Fracture Screening",
+    "category": "General triage protocols",
+    "content": "Minor ankle or wrist injuries with mild swelling and ability to bear weight without gross deformity, neurovascular compromise (numbness, cold extremity, absent pulse), or open fracture signs generally fall under Semi-Urgent or Routine outpatient evaluation. Inability to bear weight for four steps, point bony tenderness over malleoli (Ottawa Ankle Rules), visible deformity, or severe uncontrolled pain indicates Urgent orthopedic assessment.",
+    "source": "Ottawa Ankle Rules & Outpatient Musculoskeletal Triage",
+    "source_url": "https://www.bmj.com/content/326/7386/417",
+    "effective_date": "2024-01-30",
+    "keywords": ["ankle injury", "sprain", "twist", "swelling", "bruising", "bear weight", "fracture", "minor injury", "joint pain"]
+  },
+  {
+    "doc_id": "KB-015",
+    "title": "Syncope, Pre-Syncope, and Orthostatic Collapse Triage",
+    "category": "Emergency red flags",
+    "content": "Transient loss of consciousness (syncope) requires Urgent to Immediate evaluation when associated with chest pain, palpitations, exertional onset, family history of sudden cardiac death, age > 60, structural heart disease, abnormal vital signs, or head trauma during the fall. Isolated vasovagal episode in a young healthy adult with full rapid recovery still merits Urgent/Semi-Urgent clinician verification.",
+    "source": "ESC/AHA Syncope Evaluation Guidelines",
+    "source_url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000000499",
+    "effective_date": "2024-03-22",
+    "keywords": ["fainting", "syncope", "passed out", "blacked out", "dizziness", "lightheaded", "palpitations", "collapse"]
+  },
+  {
+    "doc_id": "KB-016",
+    "title": "Severe Bleeding, Laceration Control, and Hemorrhage Triage",
+    "category": "Emergency red flags",
+    "content": "Active arterial bleeding, blood soaking through dressings, deep lacerations with tendon/nerve involvement, gastrointestinal bleeding (hematemesis, melena), or postpartum hemorrhage require Immediate emergency intervention. Small superficial cuts with controlled bleeding and intact distal sensation/perfusion may be triaged as Semi-Urgent for wound care and tetanus assessment.",
+    "source": "ACS Stop the Bleed & Emergency Wound Triage Standard",
+    "source_url": "https://www.stopthebleed.org/",
+    "effective_date": "2024-04-19",
+    "keywords": ["bleeding", "severe bleeding", "laceration", "cut", "blood loss", "hematemesis", "melena", "hemorrhage"]
+  },
+  {
+    "doc_id": "KB-017",
+    "title": "Diabetic Hyperglycemia, DKA, and Hypoglycemia Triage",
+    "category": "Medication safety",
+    "content": "Patients with diabetes presenting with confusion, diaphoresis, shakiness, or capillary glucose < 70 mg/dL (hypoglycemia), or with polyuria, polydipsia, vomiting, abdominal pain, fruity breath, Kussmaul breathing, and high glucose (suspected DKA/HHS) require Immediate or Urgent emergency care. Insulin or sulfonylurea users with altered mental status must be escalated immediately.",
+    "source": "ADA Standards of Care: Hyperglycemic Crises & Hypoglycemia",
+    "source_url": "https://diabetesjournals.org/care",
+    "effective_date": "2024-05-05",
+    "keywords": ["diabetes", "insulin", "low blood sugar", "high blood sugar", "dka", "confusion", "vomiting", "thirst", "hypoglycemia"]
+  },
+  {
+    "doc_id": "KB-018",
+    "title": "Hypertensive Urgency vs Hypertensive Emergency Triage",
+    "category": "Chest pain triage",
+    "content": "Severely elevated blood pressure (systolic >= 180 mmHg or diastolic >= 120 mmHg) combined with chest pain, dyspnea, neurological deficits, vision changes, or acute confusion constitutes a hypertensive emergency requiring Immediate ED care. Asymptomatic blood pressure elevation >= 180/120 without end-organ symptoms requires Urgent clinician evaluation.",
+    "source": "ACC/AHA High Blood Pressure Clinical Practice Guideline",
+    "source_url": "https://www.heart.org/en/health-topics/high-blood-pressure",
+    "effective_date": "2024-02-02",
+    "keywords": ["high blood pressure", "hypertension", "bp 180", "headache", "blurred vision", "chest pain", "end organ"]
+  },
+  {
+    "doc_id": "KB-019",
+    "title": "Asthma and COPD Exacerbation Severity Stratification",
+    "category": "Breathing difficulty",
+    "content": "Asthma or COPD flares with poor response to rescue bronchodilator, speaking in single words, SpO2 < 92%, silent chest, or drowsiness require Immediate emergency escalation. Mild-to-moderate wheezing responsive to inhaler therapy with normal oxygenation and speech requires Urgent same-day clinician review.",
+    "source": "GINA Global Strategy for Asthma Management & GOLD COPD Report",
+    "source_url": "https://ginasthma.org/",
+    "effective_date": "2024-04-28",
+    "keywords": ["asthma", "copd", "inhaler", "wheezing", "shortness of breath", "chest tightness", "bronchodilator"]
+  },
+  {
+    "doc_id": "KB-020",
+    "title": "Dehydration, Gastroenteritis, and Fluid Loss Triage",
+    "category": "Abdominal pain",
+    "content": "Vomiting and diarrhea with inability to retain oral fluids for > 24 hours, sunken eyes, dry mucous membranes, tachycardia, hypotension, oliguria, or lethargy (especially in infants or elderly adults) warrants Urgent medical evaluation for IV hydration. Mild viral gastroenteritis tolerating oral rehydration without fever or bloody stool is Routine to Semi-Urgent.",
+    "source": "CDC/WHO Acute Gastroenteritis and Dehydration Triage",
+    "source_url": "https://www.cdc.gov/",
+    "effective_date": "2024-03-11",
+    "keywords": ["diarrhea", "vomiting", "dehydration", "nausea", "dizziness", "dry mouth", "stomach flu", "fluids"]
+  },
+  {
+    "doc_id": "KB-021",
+    "title": "Pregnancy-Associated Abdominal Pain and Bleeding Red Flags",
+    "category": "Abdominal pain",
+    "content": "Lower abdominal or pelvic pain, vaginal bleeding, shoulder-tip pain, or syncope in a person who is pregnant or may be pregnant requires Immediate or Urgent evaluation to rule out ectopic pregnancy, placental abruption, or miscarriage complications. Preeclampsia warning signs (BP >= 140/90, severe headache, visual disturbances, epigastric pain) require Immediate obstetric evaluation.",
+    "source": "ACOG Emergency Triage in Pregnancy Guidelines",
+    "source_url": "https://www.acog.org/",
+    "effective_date": "2024-05-14",
+    "keywords": ["pregnant", "pregnancy", "pelvic pain", "vaginal bleeding", "ectopic", "preeclampsia", "severe headache", "abdominal pain"]
+  },
+  {
+    "doc_id": "KB-022",
+    "title": "Urinary Tract Symptoms vs Pyelonephritis Red Flags",
+    "category": "Fever guidance",
+    "content": "Uncomplicated dysuria and urinary frequency without fever, flank pain, pregnancy, or nausea/vomiting typically represents Semi-Urgent or Routine primary care assessment. Dysuria accompanied by high fever, flank/back pain, rigors, or vomiting suggests pyelonephritis and requires Urgent clinician evaluation.",
+    "source": "IDSA Uncomplicated Cystitis and Pyelonephritis Reference",
+    "source_url": "https://www.idsociety.org/",
+    "effective_date": "2024-01-19",
+    "keywords": ["urinary", "dysuria", "burning urination", "flank pain", "kidney", "uti", "fever", "frequency"]
+  },
+  {
+    "doc_id": "KB-023",
+    "title": "Acute Ocular Pain, Chemical Splash, and Vision Loss Triage",
+    "category": "Emergency red flags",
+    "content": "Sudden unilateral or bilateral vision loss, chemical eye exposure, penetrating eye trauma, severe eye pain with halos/headache (acute angle-closure glaucoma), or flashes/floaters with curtain-like shadow requires Immediate ophthalmic/ED assessment. Mild conjunctivitis itching or watery discharge without pain or vision change is Routine.",
+    "source": "AAO Acute Ophthalmic Triage Guidelines",
+    "source_url": "https://www.aao.org/",
+    "effective_date": "2024-04-02",
+    "keywords": ["vision loss", "eye pain", "blurred vision", "chemical splash", "red eye", "flashes", "glaucoma"]
+  },
+  {
+    "doc_id": "KB-024",
+    "title": "Clinical AI Safety Verification and Anti-Hallucination Policy",
+    "category": "General triage protocols",
+    "content": "All AI-assisted triage outputs must be strictly bounded to decision support: never state a definitive diagnosis, never prescribe controlled or prescription medications, verify that every medical claim is supported by retrieved guideline passages, and block or route for human clinician review whenever contradictions, missing critical data, or confidence below 70% occur.",
+    "source": "FDA/WHO Clinical Decision Support Safety & Human Oversight Principles",
+    "source_url": "https://www.who.int/publications/i/item/9789240029200",
+    "effective_date": "2024-06-20",
+    "keywords": ["safety", "verification", "hallucination", "citation", "decision support", "clinician review", "contradiction", "confidence"]
+  }
+]
